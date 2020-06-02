@@ -3,5 +3,6 @@ Bu projede amaç başlangıçta **ibmmq** kullanımı ile ilgili örnekler doldu
 1- Proje build edin.
 1- Proje build dosyalarının bulunduğu dizini açın. (bin/debug/.... gibi)
 1- Bu kısımda powershell üzerinde ```.\IbmMQSample.exe -h``` yazarak kullanılabilir methodları öğrenebilirsiniz. Aşağıda örnekleri verilmiştir.
-![Help](https://github.com/TufanOzdemir/ibmmqsample/master/wiki/Screenshot_6.png)
-![Help](https://github.com/TufanOzdemir/ibmmqsample/master/wiki/Screenshot_7.png)
+
+![First](https://github.com/TufanOzdemir/ibmmqsample/blob/master/IbmMQSample/wiki/Screenshot_6.png)
+![Second](https://github.com/TufanOzdemir/ibmmqsample/blob/master/IbmMQSample/wiki/Screenshot_7.png)
