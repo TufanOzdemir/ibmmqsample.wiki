@@ -6,3 +6,5 @@ Bu projede amaç başlangıçta **ibmmq** kullanımı ile ilgili örnekler doldu
 
 ![First](https://github.com/TufanOzdemir/ibmmqsample/blob/master/IbmMQSample/wiki/Screenshot_6.png)
 ![Second](https://github.com/TufanOzdemir/ibmmqsample/blob/master/IbmMQSample/wiki/Screenshot_7.png)
+
+Projede CommandDotNet kullanılmış olup ekran resimlerindeki eski versiyon güncellenmiştir.
